@@ -23,9 +23,8 @@ export default function CustomParticles() {
     if (!ctx) return;
 
     let animationId: number;
-    let particles: Particle[] = [];
+    const particles: Particle[] = [];
     const maxParticles = 60;
-    const colors = ["rgba(255, 107, 74, 0.4)", "rgba(255, 150, 120, 0.35)", "rgba(7, 24, 38, 0.2)"];
 
     const resizeCanvas = () => {
       if (!canvas) return;

@@ -110,7 +110,7 @@ export default function Contact() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-3xl sm:text-4xl font-extrabold text-white font-display"
           >
-            Let's Build Something Amazing
+            {"Let's Build Something Amazing"}
           </motion.h2>
           <p className="text-gray-400 max-w-xl mx-auto text-sm sm:text-base mt-4 font-semibold tracking-wide">
             Available for freelance projects, internships, and web development opportunities.

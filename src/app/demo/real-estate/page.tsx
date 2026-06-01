@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, Check, Home, BedDouble, Bath, Square, Mail, Send, Compass, DollarSign } from "lucide-react";
+import { ArrowLeft, Check, Home, BedDouble, Bath, Square, Mail, Send, Compass } from "lucide-react";
 
 interface Property {
   title: string;

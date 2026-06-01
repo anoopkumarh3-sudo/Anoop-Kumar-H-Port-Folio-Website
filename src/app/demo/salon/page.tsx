@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, Check, Sparkles, Scissors, Smile, HelpCircle, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, Check, Sparkles, Scissors, Smile, Calendar, Clock } from "lucide-react";
 
 interface SalonService {
   name: string;

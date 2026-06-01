@@ -48,7 +48,6 @@ function CountUp({ end, suffix = "" }: { end: number; suffix?: string }) {
 export default function Skills() {
   const { skills, stats } = portfolioConfig;
   const sectionRef = useRef(null);
-  const isInView = useInView(sectionRef, { once: true, margin: "0px" });
 
   return (
     <section

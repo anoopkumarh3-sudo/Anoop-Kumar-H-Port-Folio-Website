@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Star, Quote, Award, Users, CheckCircle } from "lucide-react";
+import { Star, Quote, Award, Users } from "lucide-react";
 
 interface TestimonialItem {
   clientName: string;
@@ -57,7 +57,7 @@ export default function Testimonials() {
       opacity: 1,
       transition: {
         duration: 0.8,
-        ease: [0.16, 1, 0.3, 1],
+        ease: [0.16, 1, 0.3, 1] as const,
       },
     },
   };
@@ -169,7 +169,7 @@ export default function Testimonials() {
 
                 {/* Review Text */}
                 <p className="text-gray-300 text-sm leading-relaxed mb-6 font-sans italic relative z-10">
-                  "{item.review}"
+                  &ldquo;{item.review}&rdquo;
                 </p>
               </div>
 

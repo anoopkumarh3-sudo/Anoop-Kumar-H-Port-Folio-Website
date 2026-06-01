@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowUpRight, ExternalLink, Calendar, Award, User, Clock, ArrowRight } from "lucide-react";
+import { ExternalLink, Calendar, Award, User, Clock, ArrowRight } from "lucide-react";
 import { portfolioConfig } from "@/config/portfolio";
 import CertificateModal from "./CertificateModal";
 

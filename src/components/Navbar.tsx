@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from "react";
 import { Menu, X, ArrowUpRight } from "lucide-react";
-import { portfolioConfig } from "@/config/portfolio";
 
 const navItems = [
   { label: "Home", id: "home" },
@@ -99,7 +98,7 @@ export default function Navbar() {
             onClick={(e) => handleNavClick(e, "contact")}
             className="flex items-center gap-1.5 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-white border border-orange-primary/30 rounded-full hover:border-orange-primary hover:bg-orange-primary/5 transition-all duration-300"
           >
-            Let's Talk <ArrowUpRight className="w-3.5 h-3.5" />
+            {"Let's Talk"} <ArrowUpRight className="w-3.5 h-3.5" />
           </a>
         </div>
 

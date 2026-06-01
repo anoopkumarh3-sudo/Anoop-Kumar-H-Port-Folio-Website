@@ -1,8 +1,8 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, Check, Flame, Trophy, Heart, Activity, DollarSign } from "lucide-react";
+import { ArrowLeft, Check, Flame, DollarSign } from "lucide-react";
 
 interface GymClass {
   title: string;
@@ -23,23 +23,19 @@ export default function GymDemo() {
   const [months, setMonths] = useState(3);
   const [trainerAddon, setTrainerAddon] = useState(false);
   const [nutritionAddon, setNutritionAddon] = useState(false);
-  const [totalCost, setTotalCost] = useState(0);
-  
   const [formData, setFormData] = useState({ name: "", email: "", phone: "" });
   const [isSignedUp, setIsSignedUp] = useState(false);
 
-  // Live calculator effect
-  useEffect(() => {
-    let basePricePerMonth = 49;
-    if (months === 6) basePricePerMonth = 39;
-    if (months === 12) basePricePerMonth = 29;
+  // Derived state calculations (replaces synchronous useEffect to prevent cascading renders)
+  let basePricePerMonth = 49;
+  if (months === 6) basePricePerMonth = 39;
+  if (months === 12) basePricePerMonth = 29;
 
-    let addonCostPerMonth = 0;
-    if (trainerAddon) addonCostPerMonth += 30;
-    if (nutritionAddon) addonCostPerMonth += 15;
+  let addonCostPerMonth = 0;
+  if (trainerAddon) addonCostPerMonth += 30;
+  if (nutritionAddon) addonCostPerMonth += 15;
 
-    setTotalCost((basePricePerMonth + addonCostPerMonth) * months);
-  }, [months, trainerAddon, nutritionAddon]);
+  const totalCost = (basePricePerMonth + addonCostPerMonth) * months;
 
   const handleSignup = (e: React.FormEvent) => {
     e.preventDefault();

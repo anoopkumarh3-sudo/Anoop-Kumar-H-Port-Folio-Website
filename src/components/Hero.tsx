@@ -100,7 +100,7 @@ export default function Hero() {
             variants={itemVariants}
             className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white font-display leading-[1.1] mb-2"
           >
-            I'm{" "}
+            {"I'm "}
             <span className="relative inline-block text-transparent bg-clip-text bg-gradient-to-r from-white via-orange-primary to-orange-primary/90">
               {personal.name}
             </span>
