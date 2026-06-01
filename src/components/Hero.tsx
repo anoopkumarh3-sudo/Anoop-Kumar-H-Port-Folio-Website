@@ -119,7 +119,7 @@ export default function Hero() {
             variants={itemVariants}
             className="text-base sm:text-lg text-gray-400 max-w-xl mb-8 leading-relaxed font-sans"
           >
-            {personal.tagline} I specialize in building modern web applications using frontend and backend technologies with a focus on performance, scalability, and great user experiences.
+            {personal.tagline}
           </motion.p>
 
           {/* CTAs */}

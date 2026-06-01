@@ -7,6 +7,7 @@ import { portfolioConfig } from "@/config/portfolio";
 const navItems = [
   { label: "Home", id: "home" },
   { label: "Skills", id: "skills" },
+  { label: "Services", id: "services" },
   { label: "Projects", id: "projects" },
   { label: "Contact", id: "contact" },
 ];
